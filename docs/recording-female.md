@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 893 recorded so far.
+For a woman: these are the forms a woman says. 0 of 935 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1093,3 +1093,50 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c909bd874e` | חֲטַף סֶגּוֹל | jatáf segól | name of ◌ֱ (vowel) |  |
 | `fc8c366932` | חֲטַף קָמָץ | jatáf kamáts | name of ◌ֳ (vowel) |  |
 | `3607ebed62` | צָהֳרַיִם | tsohoráyim | example for ◌ֳ: mediodía |  |
+
+## Short texts
+
+| File name | Hebreo | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `82bc24b9ce` | פָּתוּחַ | patúaj | Letreros en la calle: Abierto |  |
+| `f9c826df42` | סָגוּר הַיּוֹם | sagúr hayóm | Letreros en la calle: Cerrado hoy |  |
+| `e32c9642bf` | יְצִיאָה | yetziá | Letreros en la calle: Salida |  |
+| `cd705c76d0` | שֵׁירוּתִים | sherutím | Letreros en la calle: Baño |  |
+| `570f35c84b` | בֵּית מִרְקַחַת | béit mirkájat | Letreros en la calle: Farmacia |  |
+| `52056747d7` | שָׁלוֹם! קוֹרְאִים לִי נוֹעָה. | shalóm! korím li nóa. | Noa se presenta: ¡Hola! Me llamo Noa. |  |
+| `8716820143` | אֲנִי גָּרָה בְּחֵיפָה. | aní gára bejáifa. | Noa se presenta: Vivo en Haifa. |  |
+| `be42c3541b` | אֲנִי בַּת שְׁלוֹשִׁים, וַאֲנִי מוֹרָה. | aní bat shloshím, vaaní morá. | Noa se presenta: Tengo treinta años y soy maestra. |  |
+| `4a214e99a3` | אֲנִי נְשׂוּאָה, וְיֵשׁ לִי שְׁנֵי יְלָדִים. | aní nesuá, veyésh li shnéi yeladím. | Noa se presenta: Estoy casada y tengo dos hijos. |  |
+| `9c7398438e` | אֲנִי אוֹהֶבֶת מוּזִיקָה. | aní ohévet múzika. | Noa se presenta: Me gusta la música. |  |
+| `6d6ac4fe72` | לֵךְ לַשּׁוּק, בְּבַקָּשָׁה. | lej lashúk, bevakashá. | La lista de compras: Por favor, ve al mercado. |  |
+| `13f6668518` | לְכִי לַשּׁוּק, בְּבַקָּשָׁה. | lejí lashúk, bevakashá. | La lista de compras: Por favor, ve al mercado. |  |
+| `1a19e47bec` | אֲנַחְנוּ צְרִיכִים לֶחֶם, חָלָב וּבֵיצִים. | anájnu tzrijím léjem, jaláv ubeitzím. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `96f6a58a19` | וְקִילוֹ עַגְבָנִיּוֹת. | vekílo agvaniyót. | La lista de compras: Y un kilo de tomates. |  |
+| `c7dd0e5bde` | אַל תִּקְנֶה דָּג: זֶה יָקָר מִדַּי. | al tikné dag: ze yakár midáy. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `3da5b46230` | אַל תִּקְנִי דָּג: זֶה יָקָר מִדַּי. | al tikní dag: ze yakár midáy. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `777548a506` | תּוֹדָה! נִתְרָאֶה הָעֶרֶב. | todá! nitraé haérev. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `f45ddc42d2` | שָׁלוֹם! אֲנִי עַכְשָׁיו בְּאֵילַת. | shalóm! aní ajsháv beeilát. | Un mensaje desde Eilat: ¡Hola! Ahora estoy en Eilat. |  |
+| `09df8f63e4` | זֹאת הַפַּעַם הָרִאשׁוֹנָה שֶׁלִּי פֹּה, וְזֶה מְאוֹד יָפֶה. | zot hapáam harishoná shelí po, veze meód yafé. | Un mensaje desde Eilat: Es mi primera vez aquí, y es muy bonito. |  |
+| `3eee3ab5fa` | אֶתְמוֹל הָלַכְתִּי לַמּוּזֵיאוֹן. | etmól halájti lamuzeón. | Un mensaje desde Eilat: Ayer fui al museo. |  |
+| `b85fb3de35` | הָאוֹכֶל טָעִים מְאוֹד, וְזֶה זוֹל. | haójel taím meód, veze zol. | Un mensaje desde Eilat: La comida es muy buena y es barata. |  |
+| `4fb0befe7d` | מָחָר יֵרֵד גֶּשֶׁם, אָז אֲנִי נִשְׁאֶרֶת בַּמָּלוֹן. | majár yeréd guéshem, az aní nishéret bamalón. | Un mensaje desde Eilat: Mañana va a llover, así que me quedo en el hotel. |  |
+| `ea348eb485` | אֲנִי מִתְגַּעְגַּעַת אֵלֶיךָ! | aní mitgaagáat eléija! | Un mensaje desde Eilat: ¡Te extraño! |  |
+| `e2acbc6ad9` | אֲנִי מִתְגַּעְגַּעַת אֵלַיִךְ! | aní mitgaagáat eláyij! | Un mensaje desde Eilat: ¡Te extraño! |  |
+| `13d066e0db` | שָׁלוֹם, חָמוּד! מָה שְׁלוֹמְךָ הַיּוֹם? | shalóm, jamúd! ma shlomjá hayóm? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `884e6a57b9` | שָׁלוֹם, חֲמוּדָה! מָה שְׁלוֹמֵךְ הַיּוֹם? | shalóm, jamudá! ma shloméj hayóm? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `9756f752a4` | אִמָּא שֶׁלְּךָ אוֹמֶרֶת שֶׁיֵּשׁ לְךָ חוֹם. | íma sheljá oméret sheyésh lejá jom. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `e96fea2aad` | אִמָּא שֶׁלָּךְ אוֹמֶרֶת שֶׁיֵּשׁ לָךְ חוֹם. | íma sheláj oméret sheyésh laj jom. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `6da9178768` | תִּשְׁתֶּה תֵּה וְתִישַׁן הַרְבֵּה. | tishté te vetishán harbé. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `ea6a9a81c9` | תִּשְׁתִּי תֵּה וְתִישְׁנִי הַרְבֵּה. | tishtí te vetishní harbé. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `fdde5149ea` | אַל תֵּלֵךְ לָעֲבוֹדָה מָחָר. | al teléj laavodá majár. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `1d021bf3ce` | אַל תֵּלְכִי לָעֲבוֹדָה מָחָר. | al teljí laavodá majár. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `beb096202e` | אֲנִי מִתְפַּלֶּלֶת עָלֶיךָ. | aní mitpalélet aléja. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `c2507f10c2` | אֲנִי מִתְפַּלֶּלֶת עָלַיִךְ. | aní mitpalélet aláyij. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `cbe73fb6ed` | רְפוּאָה שְׁלֵמָה! שֶׁאֱלֹהִים יְבָרֵךְ אוֹתְךָ! | refuá shlemá! sheelohím yevaréj otjá! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `59d2462697` | רְפוּאָה שְׁלֵמָה! שֶׁאֱלֹהִים יְבָרֵךְ אוֹתָךְ! | refuá shlemá! sheelohím yevaréj otáj! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `7dd6e497c5` | יוֹם אֶחָד, שָׂרָה הָלְכָה לַשּׁוּק. | yom ejád, sára haljá lashúk. | La billetera perdida: Un día, Sara fue al mercado. |  |
+| `0be2d72597` | פִּתְאוֹם הִיא אָמְרָה: "אֵיפֹה הָאַרְנָק שֶׁלִּי?" | pitóm hi amrá: "éifo haarnák shelí?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `eb1c8113a0` | הִיא הָיְתָה מְאוֹד מוּדְאֶגֶת. | hi haitá meód mudéguet. | La billetera perdida: Estaba muy preocupada. |  |
+| `a7a9ad7c61` | אִישׁ אֶחָד אָמַר: "זֶה הָאַרְנָק שֶׁלָּךְ?" | ish ejád amár: "ze haarnák sheláj?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `b75d054bb7` | "כֵּן! תּוֹדָה!" אָמְרָה שָׂרָה. | "ken! todá!" amrá sára. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Sara. |  |
+| `5de434b001` | בַּסּוֹף הִיא הָיְתָה שְׂמֵחָה. "בָּרוּךְ הַשֵּׁם!" | basóf hi haitá smejá. "barúj hashém!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

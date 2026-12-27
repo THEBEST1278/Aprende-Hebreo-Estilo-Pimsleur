@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 893 recorded so far.
+For a man: these are the forms a man says. 0 of 909 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1093,3 +1093,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c909bd874e` | חֲטַף סֶגּוֹל | jatáf segól | name of ◌ֱ (vowel) |  |
 | `fc8c366932` | חֲטַף קָמָץ | jatáf kamáts | name of ◌ֳ (vowel) |  |
 | `3607ebed62` | צָהֳרַיִם | tsohoráyim | example for ◌ֳ: mediodía |  |
+
+## Short texts
+
+| File name | Hebreo | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `82bc24b9ce` | פָּתוּחַ | patúaj | Letreros en la calle: Abierto |  |
+| `f9c826df42` | סָגוּר הַיּוֹם | sagúr hayóm | Letreros en la calle: Cerrado hoy |  |
+| `e32c9642bf` | יְצִיאָה | yetziá | Letreros en la calle: Salida |  |
+| `cd705c76d0` | שֵׁירוּתִים | sherutím | Letreros en la calle: Baño |  |
+| `570f35c84b` | בֵּית מִרְקַחַת | béit mirkájat | Letreros en la calle: Farmacia |  |
+| `7a87ea4dc9` | שָׁלוֹם! סְלִיחָה, אֲנִי מְאַחֵר. | shalóm! slijá, aní meajér. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `7c49041b7b` | יוֹרֵד הַרְבֵּה גֶּשֶׁם. | yoréd harbé guéshem. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `d6109693fb` | אֲנִי בָּאוֹטוֹבּוּס. | aní baótobus. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `aa536a9e58` | עוֹד עֶשֶׂר דַּקּוֹת אֲנִי בְּבֵית הַקָּפֶה. | od éser dakót aní bevéit hakafé. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `96dfa2d173` | אֲנִי מְאוֹד רָעֵב! לְהִתְרָאוֹת! | aní meód raév! lehitraót! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `7dd6e497c5` | יוֹם אֶחָד, שָׂרָה הָלְכָה לַשּׁוּק. | yom ejád, sára haljá lashúk. | La billetera perdida: Un día, Sara fue al mercado. |  |
+| `0be2d72597` | פִּתְאוֹם הִיא אָמְרָה: "אֵיפֹה הָאַרְנָק שֶׁלִּי?" | pitóm hi amrá: "éifo haarnák shelí?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `eb1c8113a0` | הִיא הָיְתָה מְאוֹד מוּדְאֶגֶת. | hi haitá meód mudéguet. | La billetera perdida: Estaba muy preocupada. |  |
+| `a7a9ad7c61` | אִישׁ אֶחָד אָמַר: "זֶה הָאַרְנָק שֶׁלָּךְ?" | ish ejád amár: "ze haarnák sheláj?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `b75d054bb7` | "כֵּן! תּוֹדָה!" אָמְרָה שָׂרָה. | "ken! todá!" amrá sára. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Sara. |  |
+| `5de434b001` | בַּסּוֹף הִיא הָיְתָה שְׂמֵחָה. "בָּרוּךְ הַשֵּׁם!" | basóf hi haitá smejá. "barúj hashém!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
